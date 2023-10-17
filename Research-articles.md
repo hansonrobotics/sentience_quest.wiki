@@ -4,7 +4,7 @@ In the following table it can be found a list of articles related to `Cognitive 
 | Article  | Labels | Description | Link | Others |
 |  :---:  |  :---:  |  :---:  |  :---:  | :---:  |
 | Communicative Agents for Software Development | `AI Agents` | | [ArXiv](https://arxiv.org/abs/2307.07924) | [Youtube Video ](https://www.youtube.com/watch?v=Zlgkzjndpak) |
-| Cognitive Architectures for Language Agents | `Cognitive AI`, `AI Agents` | | [ArXiv](https://arxiv.org/abs/2309.02427) | |
+| Cognitive Architectures for Language Agents | `Cognitive AI`, `AI Agents` | | [ArXiv](https://arxiv.org/abs/2309.02427) | [GitHub](https://github.com/ysymyth/awesome-language-agents) |
 | AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation| `AI Agents` | | [ArXiv](https://arxiv.org/abs/2308.08155) | |
 
 

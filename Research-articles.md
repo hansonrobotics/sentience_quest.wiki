@@ -1,10 +1,19 @@
 In the following table it can be found a list of articles related to `Cognitive AI` and `AI agents` in order to create a further `Bio Inspired Architecture` that will pursue the maximum goal of Hanson Robotics that is to make Sophia conscious of herself. 
 
-## Table
-| Article  | Labels | MM/YY | Description | Link | Others |
-|  :---:  |  :---:  |  :---:  |  :---:  |  :---:  | :---:  |
-| Communicative Agents for Software Development | `AI Agents` | 08/2023 |  | [ArXiv](https://arxiv.org/abs/2307.07924) | [Youtube](https://www.youtube.com/watch?v=Zlgkzjndpak), [GitHub](https://github.com/openbmb/chatdev) |
-| Cognitive Architectures for Language Agents | `Cognitive AI`, `AI Agents` | 09/2023 | | [ArXiv](https://arxiv.org/abs/2309.02427) | [GitHub](https://github.com/ysymyth/awesome-language-agents) |
-| AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation| `AI Agents` | 10/2023 | | [ArXiv](https://arxiv.org/abs/2308.08155) |[GitHub](https://github.com/microsoft/autogen) |
+## Table of papers
+| Article  | Labels | MM/YY  | Paper | Others |
+|  :---:  |  :---:  |  :---:  |  :---:  | :---:  |
+| Communicative Agents for Software Development | `AI Agents` | 08/2023 | [ArXiv](https://arxiv.org/abs/2307.07924) | [Youtube](https://www.youtube.com/watch?v=Zlgkzjndpak), [GitHub](https://github.com/openbmb/chatdev) |
+| Cognitive Architectures for Language Agents | `Cognitive AI`, `AI Agents` | 09/2023 | [ArXiv](https://arxiv.org/abs/2309.02427) | [GitHub](https://github.com/ysymyth/awesome-language-agents) |
+| AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation| `AI Agents` | 10/2023 | [ArXiv](https://arxiv.org/abs/2308.08155) |[GitHub](https://github.com/microsoft/autogen), [Discord](https://discord.gg/pAbnFJrkgZ),[Website](https://microsoft.github.io/autogen/)|
+| MetaGPT: Meta Programming for Multi-Agent Collaborative Framework | `AI Agents` | 08/2023 | [ArXiv](https://arxiv.org/abs/2308.00352) | [GitHub](https://github.com/geekan/MetaGPT), [X](https://x.com/_akhaliq/status/1713675084336861690?t=hCbIbPF9P0sq9b_fbxOUtg&s=08), [Discord](https://discord.gg/ZRHeExS6xv) |
+| MemGPT: Towards LLMs as Operating Systems | `AI Agents` | 10/2023 | [ArXiv](https://arxiv.org/abs/2310.08560) | [GitHub](https://github.com/cpacker/MemGPT), [memgpt.ai](https://memgpt.ai/)|
 
+## Table of surveys and repositories of papers and others
+| Title | MM/YYYY| Paper/Repo | Others |
+|  :---: |  :---: |  :---:  |  :---:  |
+| Must read Pappers LLM Agents | 2023  | [GitHub](https://github.com/zjunlp/LLMAgentPapers)| |
+| A Survey on Large Language Model based Autonomous Agents  | 08/2023  | [ArXiv](https://arxiv.org/abs/2308.11432)| |
+| A Survey of Chain of Thought Reasoning: Advances, Frontiers and Future  | 09/2023  | [ArXiv](https://arxiv.org/abs/2309.15402)| |
+| The Rise and Potential of Large Language Model Based Agents: A Survey  | 09/2023  | [ArXiv](https://arxiv.org/abs/2309.07864)| |
 

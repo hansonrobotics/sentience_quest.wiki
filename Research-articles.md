@@ -7,7 +7,7 @@ In the following table it can be found a list of articles related to `Cognitive 
 | Cognitive Architectures for Language Agents | `Cognitive AI`, `AI Agents` | 09/2023 | [ArXiv](https://arxiv.org/abs/2309.02427) | [GitHub](https://github.com/ysymyth/awesome-language-agents) |
 | AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation| `AI Agents` | 10/2023 | [ArXiv](https://arxiv.org/abs/2308.08155) |[GitHub](https://github.com/microsoft/autogen), [Discord](https://discord.gg/pAbnFJrkgZ),[Website](https://microsoft.github.io/autogen/)|
 | MetaGPT: Meta Programming for Multi-Agent Collaborative Framework | `AI Agents` | 08/2023 | [ArXiv](https://arxiv.org/abs/2308.00352) | [GitHub](https://github.com/geekan/MetaGPT), [X](https://x.com/_akhaliq/status/1713675084336861690?t=hCbIbPF9P0sq9b_fbxOUtg&s=08), [Discord](https://discord.gg/ZRHeExS6xv) |
-| MemGPT: Towards LLMs as Operating Systems | `AI Agents` | 10/2023 | [ArXiv](https://arxiv.org/abs/2310.08560) | [GitHub](https://github.com/cpacker/MemGPT), [memgpt.ai](https://memgpt.ai/)|
+| MemGPT: Towards LLMs as Operating Systems | `AI Agents` | 10/2023 | [ArXiv](https://arxiv.org/abs/2310.08560) | [GitHub](https://github.com/cpacker/MemGPT), [memgpt.ai](https://memgpt.ai/), [Discord](https://discord.gg/9GEQrxmVyE)|
 
 ## Table of surveys and repositories of papers and others
 | Title | MM/YYYY| Paper/Repo | Others |

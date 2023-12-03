@@ -8,6 +8,9 @@ In the following table it can be found a list of articles related to `Cognitive 
 | AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation| `AI Agents` | 10/2023 | [ArXiv](https://arxiv.org/abs/2308.08155) |[GitHub](https://github.com/microsoft/autogen), [Discord](https://discord.gg/pAbnFJrkgZ),[Website](https://microsoft.github.io/autogen/)|
 | MetaGPT: Meta Programming for Multi-Agent Collaborative Framework | `AI Agents` | 08/2023 | [ArXiv](https://arxiv.org/abs/2308.00352) | [GitHub](https://github.com/geekan/MetaGPT), [X](https://x.com/_akhaliq/status/1713675084336861690?t=hCbIbPF9P0sq9b_fbxOUtg&s=08), [Discord](https://discord.gg/ZRHeExS6xv) |
 | MemGPT: Towards LLMs as Operating Systems | `AI Agents` | 10/2023 | [ArXiv](https://arxiv.org/abs/2310.08560) | [GitHub](https://github.com/cpacker/MemGPT), [memgpt.ai](https://memgpt.ai/), [Discord](https://discord.gg/9GEQrxmVyE)|
+| AutoGen's Teachable Agent | `AI Agents` | 10/2023 | | [GitHub](https://microsoft.github.io/autogen/blog/2023/10/26/TeachableAgent/), [Discord](https://discord.gg/pAbnFJrkgZ)|
+| Autonomous Cognitive Entity (ACE) Framework | `Cognitive AI` | 09/2023 | | [GitHub](https://github.com/daveshap/ACE_Framework), [Discord](https://discord.gg/mJKUYNm8qY)|
+| LlamaFile: Distribute and run LLMs with a single file | `AI Agents` | 11/2023 | [ArXiV](https://arxiv.org/abs/2310.06775)| [GitHub](https://github.com/Mozilla-Ocho/llamafile), [Blog](https://hackaday.com/2023/12/02/mozilla-lets-folks-turn-ai-llms-into-single-file-executables/)|
 
 ## Table of surveys and repositories of papers and others
 | Title | MM/YYYY| Paper/Repo | Others |
